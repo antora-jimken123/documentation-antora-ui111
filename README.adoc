@@ -9,7 +9,7 @@
 
 = Antora Decidim UI
 
-This project is Decidim adaptation for {url-antora}[Antora], used by the Decidim Documentation website. This is based on the {url-antora-ui-repository}[antora-default-ui]
+This project is a fork of the Decidim adaptation for {url-antora}[Antora], used by the Decidim Documentation website. This is based on the {url-antora-ui-repository}[antora-default-ui]
 
 == Use this UI
 
