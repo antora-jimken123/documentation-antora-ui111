@@ -53,5 +53,8 @@
     "stylelint-config-standard": "~20.0",
     "vinyl-buffer": "~1.0",
     "vinyl-fs": "~3.0"
+  },
+  "dependencies": {
+    "caniuse-lite": "^1.0.30001509"
   }
 }
