@@ -267,7 +267,7 @@ html.is-clipped--nav {
 .navbar-item__brand-wrapper {
   /* align-items: baseline !important; */
   /* margin-top: 0.25rem; */
-  text-transform: lowercase;
+  text-transform: none;
   font-weight: 600;
   display: flex;
   flex-grow: 1;
