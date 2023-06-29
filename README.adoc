@@ -6,6 +6,7 @@
 :url-gulp: http://gulpjs.com
 :url-opendevise: https://opendevise.com
 :url-nodejs: https://nodejs.org
+:url-releases: https://github.com/midokura/documentation-antora-ui/releases
 
 = Antora Midokura UI
 
@@ -22,6 +23,26 @@ ui:
     url: https://github.com/midokura/documentation-antora-ui/releases/download/2.0/ui-bundle.zip
     snapshot: true
 ----
+
+== Troubleshooting
+
+The Development Quickstart section below explains the ideal scenario. If you have issues with it, here are a couple of gotchas and workarounds.
+
+You might have to intall some packages:
+
+ $ cat package.json
+
+If the gulp commands don't work out of the box, try:
+
+ $ npx gulp
+
+ $ npx gulp preview
+
+ $ gulp bundle
+
+ $ gulp bundle:pack
+
+When you crerate the UI bundle at [.path]_build/ui-bundle.zip_ you weill need to create a tag and a release at (url-releases).
 
 == Development Quickstart
 
