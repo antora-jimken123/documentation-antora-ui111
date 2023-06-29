@@ -42,7 +42,7 @@ If the gulp commands don't work out of the box, try:
 
  $ gulp bundle:pack
 
-When you crerate the UI bundle at [.path]_build/ui-bundle.zip_ you weill need to create a tag and a release at {url-releases}.
+When you create the UI bundle at [.path]_build/ui-bundle.zip_ you weill need to create a tag and a release at {url-releases}.
 
 == Development Quickstart
 
