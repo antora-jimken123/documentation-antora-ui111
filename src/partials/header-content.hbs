@@ -1,10 +1,10 @@
 <header class="header">
   <nav class="navbar">
     <div class="navbar-brand">
-      <div class="navbar-item__brand-wrapper">
-        <a class="navbar-item__brand" href="http://docs.midokura.com">
-          <img class="navbar-item__logo" src="{{{uiRootPath}}}/img/sony-logo.png" alt="Sony">
+      <a class="navbar-item" href="http://docs.midokura.com">
+          <img class="navbar-item" src="{{{uiRootPath}}}/img/sony-logo.png" alt="Sony">
         </a>
+      <div class="navbar-item__brand-wrapper">
         <a class="navbar-item" href="{{{or site.url (or siteRootUrl siteRootPath)}}}">{{site.title}}</a>
       </div>
 
@@ -15,6 +15,7 @@
         </div>
       </div>
       {{/if}}
+
       <button class="navbar-burger" data-target="topbar-nav">
         <span></span>
         <span></span>
