@@ -38,7 +38,7 @@
   --scrollbar-thumb-color: var(--color-gray-10);
   --scrollbar_hover-thumb-color: var(--color-gray-30);
   /* navbar */
-  --navbar-background: var(--color-light-blue);
+  --navbar-background: var(--color--bright-yellow);
   --navbar-font-color: var(-jet-50);
   --navbar_hover-background: var(--color-black);
   --navbar-button-background: var(--color-white);
@@ -119,7 +119,7 @@
   --toc-line-height: 1.2;
   /* footer */
   --footer-line-height: var(--doc-line-height);
-  --footer-background: var(--color-light-blue);
+  --footer-background: var(--color-bright-yellow);
   --footer-font-color: var(--color-gray-70);
   --footer-link-font-color: var(--color-jet-80);
   /* dimensions and positioning */
