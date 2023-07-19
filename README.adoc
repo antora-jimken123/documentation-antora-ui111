@@ -20,7 +20,7 @@ If you want to use this UI, you can do so by:
 ----
 ui:
   bundle:
-    url: https://github.com/midokura/documentation-antora-ui/releases/download/2.0/ui-bundle.zip
+    url: https://github.com/midokura/documentation-antora-ui111/releases/download/2.0/ui-bundle.zip
     snapshot: true
 ----
 
@@ -28,7 +28,7 @@ ui:
 
 The Development Quickstart section below explains the ideal scenario. If you have issues with it, here are a couple of gotchas and workarounds.
 
-You might have to intall some packages:
+You might have to install some packages:
 
  $ cat package.json
 
