@@ -1,16 +1,16 @@
 :url-antora: https://antora.org
 :url-antora-docs: https://docs.antora.org
 :url-antora-ui-repository: https://gitlab.com/antora/antora-ui-default
-:url-project: https://github.com/midokura/documentation-antora-ui
+:url-project: https://github.com/foobar/documentation-antora-ui
 :url-git: https://git-scm.com
 :url-gulp: http://gulpjs.com
 :url-opendevise: https://opendevise.com
 :url-nodejs: https://nodejs.org
-:url-releases: https://github.com/midokura/documentation-antora-ui/releases
+:url-releases: https://github.com/foobar/documentation-antora-ui/releases
 
-= Antora Midokura UI
+= Antora foobar UI
 
-This project is for {url-antora}[Antora], used by the Midokura Documentation website. This is ultimately based on the {url-antora-ui-repository}[antora-default-ui]
+This project is for {url-antora}[Antora], used by the foobar Documentation website. This is ultimately based on the {url-antora-ui-repository}[antora-default-ui]
 
 == Use this UI
 
@@ -20,7 +20,7 @@ If you want to use this UI, you can do so by:
 ----
 ui:
   bundle:
-    url: https://github.com/midokura/documentation-antora-ui111/releases/download/2.0/ui-bundle.zip
+    url: https://github.com/foobar/documentation-antora-ui111/releases/download/2.0/ui-bundle.zip
     snapshot: true
 ----
 
